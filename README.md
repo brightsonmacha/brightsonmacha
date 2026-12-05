@@ -1,15 +1,11 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=FF7722&size=30&center=true&vCenter=true&width=600&height=45&lines=Hi+there!+I'm+Brightson+👋;Software+Engineer;Full-Stack+Developer;Problem+Solver" />
+  <img src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&color=FF7722&size=30&center=true&vCenter=true&width=600&height=45&lines=Hi+there!+I'm+Brightson+👋;Software+Engineer;Full-Stack+Developer;Problem+Solver" />
 </div>
 
-<div style="background-color:rgb(23, 23, 23); padding: 20px; border-radius: 10px; margin: 20px 0;">
-
-🏠 Based in Dar es Salaam, Tanzania  
-💼 Software Engineer passionate about system integrations  
-🚀 Experienced in developing and scaling web & mobile applications  
-🛠️ Love building side projects in my free time
-
-</div>
+- 🏠 Based in Dar es Salaam, Tanzania
+- 💼 Software Engineer passionate about system integrations
+- 🚀 Experienced in developing and scaling web & mobile applications
+- 🛠️ Love building side projects in my free time
 
 ## 🌐 Let's Connect!
 
@@ -26,16 +22,24 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=brightsonmacha&show_icons=true&theme=radical&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brightsonmacha&layout=compact&theme=radical&count_private=true" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=brightsonmacha&theme=radical" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=brightsonmacha&theme=radical" alt="Top languages by commit" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=brightsonmacha&theme=radical&hide_border=true&border_radius=10&mode=weekly" />
+  <img alt="GitHub trophies" src="https://github-profile-trophy-kappa.vercel.app/?username=brightsonmacha&theme=radical&hide_border=true&border_radius=10&mode=weekly" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=brightsonmacha&theme=radical&hide_border=true&border_radius=10&mode=weekly" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=brightsonmacha&theme=radical&hide_border=true&border_radius=10&mode=weekly" />
+</div>
+
+## 🎁 GitHub Wrapped
+
+<div align="center">
+
+[![@brightsonmacha's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=brightsonmacha&theme=1)](https://git-wrapped.com/2026/brightsonmacha)
+
 </div>
 
 ## 💻 Tech Stack
@@ -78,7 +82,7 @@
 <br>
 
 ![Oracle](https://img.shields.io/badge/oracle-%23F24E1E.svg?style=for-the-badge&logo=oracle&logoColor=white)
-![SqLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2307405e.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
@@ -125,7 +129,7 @@
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
-![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+![Swagger](https://img.shields.io/badge/-Swagger-%2385EA2D?style=for-the-badge&logo=swagger&logoColor=white)
 
 </details>
 
